@@ -28,6 +28,26 @@ Import Bank File is for open accounts that aren't linked to bank sync. A linked 
 
 Bow remembers the columns you chose for that account on this iPhone, and uses them again for a file with the same column names.
 
+## Open a file from another app
+
+On iPhone, you can also start from the file. In Files, Mail or anywhere you can share a CSV, OFX or QFX file, tap the Share button and choose **Bow**. Import Bank File opens with the file, and asks which account it's for.
+
+## Apple Card
+
+Import Bank File works with Apple Card's statements. On a credit card account, Import Bank File has **How to Export from Apple Card**, with the steps:
+
+- **On iPhone:** open Wallet and tap Apple Card, then **Card Balance**. Under **Statements**, tap **Export Transactions**, choose the dates and **CSV**, and tap **Done**. In the Share menu, tap **Bow**.
+- **On a Mac:** go to [card.apple.com](https://card.apple.com), click **Statements**, then **Export Transactions**. Choose the dates and **CSV**, click **Export**, then choose the file in Import Bank File.
+
+Choose CSV over OFX: it has each store's name and says what each line is, so Bow files it for you:
+
+- **Payments** to the card wait to be paired as a transfer from the account you paid it from.
+- **Interest** goes under the card's interest and fees, with no envelope needed.
+- **Installments** all come in under one payee, **Apple Card Monthly Installments**, with "7 of 12" in the memo.
+- **Daily Cash** comes in under one payee, **Daily Cash**.
+
+When you open an Apple Card file from the Share menu, Bow picks the account you imported Apple Card into before. If you import the same dates as CSV and then as OFX, Bow leaves out what it already has.
+
 In a CSV, an amount marked **DR** is money out and one marked **CR** is money in, like “12.50 DR”. Amounts grouped the Indian way, like “1,00,000.00”, read too.
 
 ## What Bow does with each transaction

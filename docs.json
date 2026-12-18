@@ -16,7 +16,8 @@
           "index",
           "quickstart",
           "how-bow-works",
-          "iphone-duo"
+          "iphone-duo",
+          "mac"
         ]
       },
       {
@@ -24,8 +25,10 @@
         "pages": [
           "assign-money",
           "targets",
+          "month-at-a-glance",
           "overspending",
           "owed-to-you",
+          "insights",
           "undo-and-recently-deleted"
         ]
       },
@@ -33,6 +36,8 @@
         "group": "Transactions",
         "pages": [
           "log-a-transaction",
+          "details-screens",
+          "store-logos",
           "scheduled-transactions",
           "payment-plans",
           "apple-intelligence",
@@ -130,7 +135,7 @@
       }
     ]
   },
-  "description": "Help for Bow, the envelope budgeting app for iPhone.",
+  "description": "Help for Bow, the envelope budgeting app for iPhone and Mac.",
   "fonts": {
     "heading": {
       "family": "M PLUS Rounded 1c",
