@@ -16,8 +16,7 @@
           "index",
           "quickstart",
           "how-bow-works",
-          "iphone-duo",
-          "mac"
+          "iphone-duo"
         ]
       },
       {
@@ -135,7 +134,7 @@
       }
     ]
   },
-  "description": "Help for Bow, the envelope budgeting app for iPhone and Mac.",
+  "description": "Help for Bow, the envelope budgeting app for iPhone.",
   "fonts": {
     "heading": {
       "family": "M PLUS Rounded 1c",
