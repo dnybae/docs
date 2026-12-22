@@ -22,22 +22,34 @@ Import Bank File is for open accounts that aren't linked to bank sync. A linked 
     If the first row holds column names, keep **First Row Is Column Names** on. Under **Columns**, check **Date**, **Payee** and **Memo**. Under **Amounts**, choose **One Column** if the file has one amount column, or **Money In and Out** if it has two, like Debit Amount and Credit Amount. If purchases show as money in, turn on **Swap Money In and Out**. If Bow can't tell whether dates are month first or day first, choose a **Date Order**. OFX and QFX files skip this step.
   </Step>
   <Step title="Review and import">
-    Under **Review**, Bow shows what it will do, then tap **Import**. A message confirms how many transactions came in, with **Undo**.
+    Under **Review**, Bow shows what it will do. Tap **Import** at the top right. A message confirms how many transactions came in, with **Undo**.
   </Step>
 </Steps>
 
 Bow remembers the columns you chose for that account on this iPhone, and uses them again for a file with the same column names.
 
+## Earlier transactions
+
+Transactions dated before the account's starting balance don't count in your budget. When a file has some, or when Bow can move the starting balance back, Import Bank File shows **Earlier Transactions**:
+
+| Choice | What happens |
+| --- | --- |
+| **Leave Out** | They don't come in. |
+| **Keep as History** | They come in as history: shown in the account, but not in your balance or envelopes. |
+| **Move Starting Balance to** a day | The starting balance moves back to the file's first day this month. Bow works it out from today's balance and the file, so today's balance stays the same. Transactions from that day on count in your budget, so their spending needs envelopes; earlier ones come in as history. **Review** shows the new starting balance, so you can check it against your bank. |
+
+Move Starting Balance is offered only in the month the account's starting balance is in, for an account that isn't linked to bank sync or brought over from YNAB. See [Change the starting balance](/accounts#change-the-starting-balance).
+
 ## Open a file from another app
 
-On iPhone, you can also start from the file. In Files, Mail or anywhere you can share a CSV, OFX or QFX file, tap the Share button and choose **Bow**. Import Bank File opens with the file, and asks which account it's for.
+You can also start from the file. In Files, Mail or anywhere you can share a CSV, OFX or QFX file, tap the Share button and choose **Bow**. Import Bank File opens with the file, and asks which **Account** it's for: an open account that isn't linked to bank sync.
 
 ## Apple Card
 
 Import Bank File works with Apple Card's statements. On a credit card account, Import Bank File has **How to Export from Apple Card**, with the steps:
 
-- **On iPhone:** open Wallet and tap Apple Card, then **Card Balance**. Under **Statements**, tap **Export Transactions**, choose the dates and **CSV**, and tap **Done**. In the Share menu, tap **Bow**.
-- **On a Mac:** go to [card.apple.com](https://card.apple.com), click **Statements**, then **Export Transactions**. Choose the dates and **CSV**, click **Export**, then AirDrop the file to your iPhone and tap **Bow**.
+- **On iPhone:** open Wallet and tap Apple Card, then **Card Balance**. Under **Statements**, tap **Export Transactions**, choose the dates and **CSV**, then tap **Done**. In the Share menu, tap **Bow**.
+- **On a Mac:** in a web browser, go to [card.apple.com](https://card.apple.com) and sign in with your Apple Account. Click **Statements**, then **Export Transactions**. Choose the dates and **CSV**, then click **Export**. AirDrop the file to your iPhone, then tap **Bow**.
 
 Choose CSV over OFX: it has each store's name and says what each line is, so Bow files it for you:
 
@@ -46,7 +58,7 @@ Choose CSV over OFX: it has each store's name and says what each line is, so Bow
 - **Installments** all come in under one payee, **Apple Card Monthly Installments**, with "7 of 12" in the memo.
 - **Daily Cash** comes in under one payee, **Daily Cash**.
 
-When you open an Apple Card file from the Share menu, Bow picks the account you imported Apple Card into before. If you import the same dates as CSV and then as OFX, Bow leaves out what it already has.
+When you open an Apple Card file from the Share menu, Bow picks the account you imported Apple Card into before on this iPhone, or else the one account with Apple Card in its name. If you import the same dates as CSV and then as OFX, Bow leaves out what it already has.
 
 In a CSV, an amount marked **DR** is money out and one marked **CR** is money in, like “12.50 DR”. Amounts grouped the Indian way, like “1,00,000.00”, read too.
 
@@ -57,11 +69,11 @@ Bow sorts the file the way bank sync does. The review shows how many land in eac
 | Group | What happens |
 | --- | --- |
 | **New** | Added to the account. |
-| **Matched to Your Entries** | Paired with a transaction you entered, so it's counted once. |
-| **To Review** | Added, and waits in Spending for you to confirm. See [Approve bank transactions](/approve-bank-transactions). |
-| **Paired as Transfers** | Paired with the other side of a transfer, like a card payment. |
-| **Already Imported** | Left out, because it came in from an earlier file. |
-| **Left Out, Before** a date | From before the account's starting balance. Turn on **Include Earlier Transactions** to bring them in as history that doesn't change the balance. |
+| **Matched to your entries** | Paired with a transaction you entered, so it's counted once. |
+| **To review** | Added, and waits in Spending for you to confirm. See [Approve bank transactions](/approve-bank-transactions). |
+| **Paired as transfers** | Paired with the other side of a transfer, like a card payment. |
+| **Already imported** | Left out, because it came in from an earlier file. |
+| **Left out, before** a date | From before the account's starting balance, while **Earlier Transactions** is **Leave Out**. See [Earlier transactions](#earlier-transactions). |
 
 Imported transactions arrive [posted](/verify-balance).
 
@@ -69,7 +81,7 @@ Imported transactions arrive [posted](/verify-balance).
 
 Bow remembers every transaction it imported, so the same file, or one that overlaps an earlier one, adds only what's new. A transaction you deleted doesn't come back. Two identical purchases on the same day still count as two.
 
-**Lines Skipped** counts lines in a CSV that have no date or amount Bow can read, like a title or a total.
+**Lines skipped** counts lines Bow couldn't use, like a title, a total or a line with no date or amount it can read. The note under **Review** says why.
 
 ## If something goes wrong
 
@@ -79,7 +91,8 @@ If Bow can't use the file, it says why in **Couldn't import bank file**:
 - **This file has no transactions Bow can read.**
 - **This file has transactions from more than one account.** Download one account's transactions at a time.
 - **Its amounts have three decimal places**, like the Kuwaiti dinar. Bow keeps amounts to two decimal places, so it can't import these files.
-- **iCloud is still bringing your budget from your other devices.** Try again once this iPhone is online and has synced, so Bow can match the file against everything you've entered.
+- **This file's amounts are in another currency** than your budget's. Bow doesn't convert between currencies.
+- **iCloud is still bringing your budget from your other devices.** Try again once you're online and it's finished, so Bow can match the file against everything you've entered.
 
 <Note>
   Importing changes your budget, so it needs a plan. While your budget is [read-only](/subscriptions), Import Bank File opens Bow's plans.
