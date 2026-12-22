@@ -1,0 +1,87 @@
+---
+title: "Add and manage accounts"
+sidebarTitle: "Accounts"
+description: "Add checking, savings, cash, credit card, loan and investment accounts in Bow, edit them, change a starting balance, and close, reopen or delete an account."
+icon: "building-columns"
+---
+
+Accounts hold your real money. On the **Accounts** tab they're grouped by kind: **Cash** and **Credit** are on budget, **Investments** and **Loans** are off budget. Closed accounts wait at the bottom under **Closed**.
+
+## Add an account
+
+<Steps>
+  <Step title="Open Accounts and tap ⋯">
+    Choose **Add Account**. You can also touch and hold a group's name and choose **Add Account**.
+  </Step>
+  <Step title="Name it and choose its type">
+    Type a name, then choose a **Type**.
+  </Step>
+  <Step title="Enter its balance">
+    For a bank or cash account, enter its **Starting balance**: your current balance. For a credit card or loan, enter the **Amount owed** now. Bow tracks activity from today, so earlier payments are already included.
+
+    For a card that owes you money, like after a refund, turn on **Account Is in Credit**.
+  </Step>
+  <Step title="Tap Create Account">
+  </Step>
+</Steps>
+
+## Account types
+
+| Type | Budget | What it means |
+| --- | --- | --- |
+| **Checking**, **Savings**, **Cash** | On budget | Money here is ready to assign to envelopes. |
+| **Credit Card** | On budget | Card spending comes out of envelopes, and Bow sets money aside to pay the card. See [Credit cards](/credit-cards). |
+| **Loan** | Off budget | Tracked in net worth. Pay it from an envelope with a transfer. |
+| **Investment**, **Other Asset** | Off budget | Tracked in net worth, outside your spending budget. |
+
+Until an account has transactions, you can change it to any type. After that, it can only change to a type of the same kind, like Checking to Savings.
+
+## Edit an account
+
+Open the account and tap **Edit Account**, or touch and hold it on Accounts and choose **Edit Account**. You can change its name, type, notes and [icon](/store-logos). Tap **Save Changes**.
+
+An account's balance follows its transactions. If it doesn't match your bank, use [Verify Balance](/verify-balance) on the account.
+
+## Change the starting balance
+
+In the month an account starts, you can change the day its starting balance is from and its amount, like after you added it with the wrong balance.
+
+<Steps>
+  <Step title="Open Edit Account and tap Starting balance">
+    The row shows the amount and its day. If it doesn't open, the starting balance can't change anymore.
+  </Step>
+  <Step title="Change the Date or the Amount">
+    Changing the day fills in the amount that keeps today's balance the same. Transactions from that day on count in your budget; earlier ones are kept as history. If you change the amount, Bow tells you how much it changes today's balance.
+  </Step>
+  <Step title="Tap Save Changes">
+    The message that follows offers **Undo**.
+  </Step>
+</Steps>
+
+The starting balance can change only until the month it's in ends, and only to a day from the start of that month up to the account's first counted transaction. It can't change for a closed account, an account linked to [bank sync](/connect-your-bank), or an account brought over from YNAB. Save any other changes in Edit Account first. If transactions from your other devices may still be arriving, Bow asks you to try again once this iPhone has synced.
+
+[Import Bank File](/import-bank-file#earlier-transactions) can also move the starting balance to a file's first day.
+
+## Close or reopen an account
+
+Close an account you no longer use. Its history stays in Bow, and it leaves Accounts, Budget and pickers.
+
+1. Open **Edit Account** and tap **Close Account**.
+2. If the balance is zero, tap **Close Account** to confirm.
+3. If it still has a balance, cancel and record a transfer to move the money somewhere. Or tap **Record Adjustment and Close**: Bow adds a balance adjustment to zero, then closes it. On a bank or cash account, Ready to Assign changes by the same amount.
+
+Its scheduled transactions are paused. For a credit card, first move any money set aside for its payment back to Ready to Assign, including money assigned to its payment in later months.
+
+To reopen it, open it under **Closed** on Accounts, tap **Edit Account** and choose **Reopen Account**. Its paused schedules stay paused until you resume them.
+
+## Delete an account
+
+An account with no transactions, schedules or money assigned to its payment can be deleted: in **Edit Account**, tap **Delete Account**. It stays in **Settings › Recently Deleted** for 30 days. An account that has been used can be closed instead.
+
+## Reorder accounts
+
+Tap **⋯** on Accounts and choose **Reorder Accounts**, then drag the handles. Accounts move within their group, and the order is the same on your other devices. Credit card payments on Budget keep their own order.
+
+## Balance adjustments
+
+When you verify a balance or close an account with a balance, Bow can record a balance adjustment. It changes the balance without counting as spending, so it never needs an envelope. Tap one to see it, and tap **Delete Adjustment** to put the account back at the balance it had before.

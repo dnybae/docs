@@ -23,18 +23,21 @@
         "group": "Budgeting",
         "pages": [
           "assign-money",
+          "envelopes-and-groups",
           "targets",
           "month-overview",
           "overspending",
           "owed-to-you",
           "insights",
-          "undo-and-recently-deleted"
+          "undo-and-recently-deleted",
+          "recent-moves"
         ]
       },
       {
         "group": "Transactions",
         "pages": [
           "log-a-transaction",
+          "search-spending",
           "details-screens",
           "store-logos",
           "scheduled-transactions",
@@ -46,6 +49,7 @@
       {
         "group": "Accounts",
         "pages": [
+          "accounts",
           "credit-cards",
           "verify-balance"
         ]
