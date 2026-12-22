@@ -24,7 +24,7 @@
         "pages": [
           "assign-money",
           "targets",
-          "month-at-a-glance",
+          "month-overview",
           "overspending",
           "owed-to-you",
           "insights",
@@ -144,5 +144,12 @@
       "family": "M PLUS Rounded 1c",
       "weight": 400
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/month-at-a-glance",
+      "destination": "/month-overview",
+      "permanent": true
+    }
+  ]
 }
